@@ -1,0 +1,94 @@
+body {
+    font-family: Arial,sans-serif;
+    background: #eeee;
+    margin: 0;
+}
+
+head{
+    background: #244b83;
+    color: wheat;
+    text-align: center;
+    padding: 20px;
+}
+
+main{
+    width: 90%;
+    max-width: 900px;
+    margin: 25px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2{
+    color: block;
+}
+
+label{
+    display: block;
+    margin-top: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing:  border-box;
+}
+
+button {
+    background: #244b83;
+    color: white;
+    padding: 10px;
+    border: nome;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #17345e;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #dce5f2;
+}
+
+.editar {
+    background: green;
+}
+
+.excluir {
+    background: red;
+}
+
+#cancelar {
+    background: gray;
+}
+
+#mensagem {
+    overflow: auto;
+}
+
+.rolagem {
+    overflow: auto;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+        box-sizing: border-box;
+    }
+}
