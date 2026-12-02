@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>AvaliacaoFront</title>
+    <link rel="stylesheet" href="style/estilo.css">
+</head>
+<body>
+    
+    <header>
+    <h1>AvaliacaoFront</h1>
+    <p>Casdrasto de entrada e saida de produtos</p>
+    </header>
+
+    <main>
+        <section class="caixa">
+        <h2 id="titulo">Nova motimentação</h2>
+
+        <form id="formulario">
+
+            <input type="hidden" id="id">
+
+            <label>Produto:</label>
+            <input type="text" id="produto" required>
+
+            <label>Tipo de movimentação:</label>
+            <select id="tipo" required>
+                <option valus="E">Entrada (E)</option>
+                <option valus="S">Saida (S)</option>
+            </select>
+            
+            <label>Quanidade:</label>
+            <input type="number" id="quantidade" min="1" required>
+
+            <label>Responsavel:</label>
+            <input type="text" id="salvar">
+
+            <button type="submit" id="salvar">
+                Cadastrar
+            </button>
+            
+
+
+            <button type="button" id="cancelar" hidder>
+                Cancelar
+            </button>
